@@ -4390,7 +4390,7 @@ Thanks to total order broadcast, all nodes are guaranteed to make the same decis
 \subsection{Linearizability}\label{sec:linearizability}
 
 An atomic commitment protocol is a way of preserving consistency across multiple replicas in the face of faults, by ensuring that all participants of a transaction either commit or abort.
-However, when there are multiple nodes concurrently reading and modifying some shared data concurrently, ensuring the same commit or abort outcome for all nodes is not sufficient.
+However, when there are multiple nodes concurrently reading and modifying some shared data, ensuring the same commit or abort outcome for all nodes is not sufficient.
 We also have to reason about the interaction that arises from concurrent activity.
 
 In this section we will introduce one particular consistency model for concurrent system that is called \emph{linearizability}.
